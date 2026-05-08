@@ -1,0 +1,557 @@
+Q1. What will be the output?
+
+#include<stdio.h>
+int fun(int n){
+if(n<=1) return 1;
+return n + fun(n-1);
+}
+int main(){
+int x = fun(4);
+printf("%d",x);
+}
+
+A. 8
+B. 10
+C. 9
+D. 7
+
+Answer: B
+
+Q2. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i,j,sum=0;
+for(i=1;i<=3;i++){
+for(j=1;j<=i;j++){
+sum+=i*j;
+}
+}
+printf("%d",sum);
+}
+
+A. 14
+B. 15
+C. 18
+D. 20
+
+Answer: B
+
+Q3. What will be the output?
+
+#include<stdio.h>
+int f(int n){
+if(n==0) return 0;
+return n + f(n-2);
+}
+int main(){
+printf("%d",f(6));
+}
+
+A. 12
+B. 9
+C. 6
+D. 8
+
+Answer: A
+
+Q4. What will be the output?
+
+#include<stdio.h>
+int main(){
+int a[5]={1,3,5,7,9};
+int i,sum=0;
+for(i=0;i<5;i++){
+if(a[i]%2)
+sum+=a[i];
+}
+printf("%d",sum);
+}
+
+A. 25
+B. 15
+C. 9
+D. 5
+
+Answer: A
+
+Q5. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i=0;
+while(i<4){
+printf("%d",i);
+i+=2;
+}
+}
+
+A. 02
+B. 024
+C. 0123
+D. 13
+
+Answer: B
+
+Q6. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i,j,count=0;
+for(i=0;i<3;i++){
+for(j=0;j<3;j++){
+if(i+j>=2)
+count++;
+}
+}
+printf("%d",count);
+}
+
+A. 3
+B. 4
+C. 5
+D. 6
+
+Answer: B
+
+Q7. What will be the output?
+
+#include<stdio.h>
+int main(){
+int x=1;
+for(int i=1;i<=3;i++){
+for(int j=1;j<=2;j++){
+x+=i+j;
+}
+}
+printf("%d",x);
+}
+
+A. 16
+B. 15
+C. 13
+D. 18
+
+Answer: A
+
+Q8. What will be the output?
+
+#include<stdio.h>
+int f(int n){
+if(n<=1) return n;
+return f(n-1)+f(n-2);
+}
+int main(){
+printf("%d",f(6));
+}
+
+A. 8
+B. 13
+C. 5
+D. 3
+
+Answer: A
+
+Q9. What will be the output?
+
+#include<stdio.h>
+int main(){
+int a=2,b=3,c=4;
+int x = ab + c/a + b%c + ab;
+printf("%d",x);
+}
+
+A. 12
+B. 14
+C. 16
+D. 18
+
+Answer: B
+
+Q10. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i,j,sum=0;
+for(i=1;i<=3;i++){
+for(j=1;j<=3;j++){
+if(i==j)
+sum+=i;
+}
+}
+printf("%d",sum);
+}
+
+A. 6
+B. 3
+C. 9
+D. 5
+
+Answer: A
+
+Q11. What will be the output?
+
+#include<stdio.h>
+int main(){
+int a[4]={2,4,6,8};
+int i,p=1;
+for(i=0;i<4;i++){
+p*=a[i]/2;
+}
+printf("%d",p);
+}
+
+A. 24
+B. 16
+C. 48
+D. 32
+
+Answer: B
+
+Q12. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i;
+for(i=0;i<5;i++){
+if(i==3) break;
+}
+printf("%d",i);
+}
+
+A. 3
+B. 4
+C. 5
+D. 2
+
+Answer: A
+
+Q13. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i;
+for(i=0;i<4;i++){
+if(i==2) continue;
+printf("%d",i);
+}
+}
+
+A. 013
+B. 0123
+C. 023
+D. 123
+
+Answer: A
+
+Q14. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i,j;
+for(i=1;i<=3;i++){
+for(j=1;j<=i;j++){
+printf("%d",j);
+}
+}
+}
+
+A. 112123
+B. 123123
+C. 111222333
+D. 123
+
+Answer: A
+
+Q15. What will be the output?
+
+#include<stdio.h>
+int main(){
+int x=1;
+for(int i=1;i<=3;i++){
+x = x*i + 1;
+}
+printf("%d",x);
+}
+
+A. 10
+B. 9
+C. 7
+D. 13
+
+Answer: A
+Q16. What will be the output?
+
+#include<stdio.h>
+int f(int n){
+if(n==1) return 1;
+return n*f(n-1);
+}
+int main(){
+printf("%d",f(4));
+}
+
+A. 12
+B. 24
+C. 16
+D. 20
+
+Answer: B
+
+Q17. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i,j,sum=0;
+for(i=1;i<=4;i++){
+for(j=1;j<=i;j++){
+sum++;
+}
+}
+printf("%d",sum);
+}
+
+A. 8
+B. 10
+C. 12
+D. 14
+
+Answer: B
+
+Q18. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i=0;
+while(i<5){
+i++;
+if(i%2==0) continue;
+printf("%d",i);
+}
+}
+
+A. 12345
+B. 135
+C. 24
+D. 15
+
+Answer: B
+
+Q19. What will be the output?
+
+#include<stdio.h>
+int main(){
+int a=1,b=1,c;
+for(int i=0;i<3;i++){
+c=a+b;
+a=b;
+b=c;
+}
+printf("%d",c);
+}
+
+A. 3
+B. 5
+C. 8
+D. 13
+
+Answer: B
+
+Q20. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i,j;
+for(i=1;i<=3;i++){
+for(j=1;j<=3;j++){
+printf("%d",i+j);
+}
+}
+}
+
+A. 234345456
+B. 123234345
+C. 345456567
+D. 222333444
+
+Answer: A
+
+Q21. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i=1,sum=0;
+while(i<=5){
+sum+=i*i;
+i++;
+}
+printf("%d",sum);
+}
+
+A. 30
+B. 55
+C. 25
+D. 35
+
+Answer: B
+
+Q22. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i,j;
+for(i=1;i<=3;i++){
+for(j=1;j<=3;j++){
+if(i*j%2==0)
+printf("1");
+else
+printf("0");
+}
+}
+}
+
+A. 010101010
+B. 011011011
+C. 101101101
+D. 001001001
+
+Answer: A
+
+Q23. What will be the output?
+
+#include<stdio.h>
+int f(int n){
+if(n<=0) return 0;
+return n + f(n-3);
+}
+int main(){
+printf("%d",f(7));
+}
+
+A. 7
+B. 10
+C. 12
+D. 14
+
+Answer: C
+
+Q24. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i,j,count=0;
+for(i=0;i<4;i++)
+for(j=0;j<4;j++)
+if(i<j) count++;
+printf("%d",count);
+}
+
+A. 4
+B. 5
+C. 6
+D. 8
+
+Answer: C
+
+Q25. What will be the output?
+
+#include<stdio.h>
+int main(){
+int x=1;
+for(int i=1;i<=4;i++)
+x = x + i*i;
+printf("%d",x);
+}
+
+A. 25
+B. 30
+C. 31
+D. 35
+
+Answer: C
+
+Q26. What will be the output?
+
+#include<stdio.h>
+int main(){
+int a=5;
+printf("%d",a<<2);
+}
+
+A. 10
+B. 20
+C. 40
+D. 8
+
+Answer: B
+
+Q27. What will be the output?
+
+#include<stdio.h>
+int main(){
+int a=16;
+printf("%d",a>>2);
+}
+
+A. 2
+B. 4
+C. 8
+D. 16
+
+Answer: B
+
+Q28. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i,j;
+for(i=1;i<=3;i++){
+for(j=1;j<=i;j++){
+printf("%d",i*j);
+}
+}
+}
+
+A. 126369
+B. 123456
+C. 112233
+D. 369126
+
+Answer: A
+
+Q29. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i=1,x=1;
+while(i<=4){
+x*=i;
+i++;
+}
+printf("%d",x);
+}
+
+A. 12
+B. 24
+C. 16
+D. 32
+
+Answer: B
+
+Q30. What will be the output?
+
+#include<stdio.h>
+int main(){
+int i,j,sum=0;
+for(i=1;i<=3;i++)
+for(j=1;j<=3;j++)
+sum+=i+j;
+printf("%d",sum);
+}
+
+A. 27
+B. 30
+C. 36
+D. 18
+
+Answer: C

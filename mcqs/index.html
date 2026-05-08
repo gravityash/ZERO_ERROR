@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Test</title>
+
+<style>
+
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family:Segoe UI, Arial, sans-serif;
+    background:linear-gradient(135deg,#1e3c72,#2a5298);
+}
+
+/* HEADER */
+
+.header{
+    background:#0d1b2a;
+    color:white;
+    padding:15px;
+    text-align:center;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* TIMER */
+
+.timer{
+    position:fixed;
+    top:10px;
+    right:20px;
+    background:#ff3b3b;
+    color:white;
+    padding:10px 15px;
+    border-radius:8px;
+    font-weight:bold;
+    font-size:16px;
+}
+
+/* CARD */
+
+.container{
+    width:1000px;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:12px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.3);
+}
+
+h1{
+    text-align:center;
+}
+
+h2{
+    color:#1e3c72;
+}
+
+input[type=text]{
+    width:100%;
+    padding:10px;
+    margin:5px 0 10px 0;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+/* QUESTION */
+
+.section{
+    border-left:5px solid #2a5298;
+    padding:10px;
+    margin-top:15px;
+    background:#f9f9f9;
+    border-radius:6px;
+}
+
+/* OPTIONS */
+
+label{
+    display:block;
+    padding:8px;
+    margin:5px 0;
+    border-radius:6px;
+    background:#e9ecef;
+    cursor:pointer;
+}
+
+label:hover{
+    background:#cfe2ff;
+}
+
+/* BUTTON */
+
+button{
+    margin-top:20px;
+    padding:12px;
+    width:100%;
+    background:#1e3c72;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* FOOTER */
+
+.footer{
+    margin-top:40px;
+    background:#0d1b2a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+pre{
+background:#111;
+color:#0f0;
+padding:10px;
+border-radius:6px;
+overflow:auto;
+}
+.popup{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+display:none;
+justify-content:center;
+align-items:center;
+}
+
+.popup-box{
+background:white;
+padding:20px;
+border-radius:10px;
+text-align:center;
+width:300px;
+}
+
+.popup-box button{
+margin:5px;
+padding:10px;
+width:100px;
+}
+</style>
+
+</head>
+<body>
+
+
+<div class="header">
+IMS Engineering College - Online Test Portal
+</div>
+
+
+<div class="timer" id="timer">
+Time Left: 60:00
+</div>
+
+
+<form action="save.php" method="post" id="testForm">
+
+<div class="container">
+
+<h1>Online MCQ Test</h1>
+
+
+<!-- STUDENT DETAILS -->
+
+<div class="section">
+
+<h2>Student Details</h2>
+
+<input type="text" name="name" placeholder="Enter Name" required>
+<input type="text" name="rollno" placeholder="Enter Roll No" required>
+<input type="text" name="branch" placeholder="Enter Branch" required>
+
+</div>
+
+
+<!-- QUESTION 1 -->
+
+<!-- ================= Q1 ================= -->
+
+<div class="section">
+
+<h2>Question 1</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int fun(int n){
+    if(n<=1) return 1;
+    return n + fun(n-1);
+}
+
+int main(){
+    int x = fun(4);
+    printf("%d",x);
+}
+</code></pre>
+
+<label><input type="radio" name="q1" value="wrong" required> 8</label>
+<label><input type="radio" name="q1" value="correct"> 10</label>
+<label><input type="radio" name="q1" value="wrong"> 9</label>
+<label><input type="radio" name="q1" value="wrong"> 7</label>
+
+</div>
+
+
+
+<!-- ================= Q2 ================= -->
+
+<div class="section">
+
+<h2>Question 2</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+    int i,j,sum=0;
+
+    for(i=1;i<=3;i++){
+        for(j=1;j<=i;j++){
+            sum+=i*j;
+        }
+    }
+
+    printf("%d",sum);
+}
+</code></pre>
+
+<label><input type="radio" name="q2" value="wrong" required> 14</label>
+<label><input type="radio" name="q2" value="correct"> 15</label>
+<label><input type="radio" name="q2" value="wrong"> 18</label>
+<label><input type="radio" name="q2" value="wrong"> 20</label>
+
+</div>
+
+
+
+<!-- ================= Q3 ================= -->
+
+<div class="section">
+
+<h2>Question 3</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int f(int n){
+    if(n==0) return 0;
+    return n + f(n-2);
+}
+
+int main(){
+    printf("%d",f(6));
+}
+</code></pre>
+
+<label><input type="radio" name="q3" value="correct" required> 12</label>
+<label><input type="radio" name="q3" value="wrong"> 9</label>
+<label><input type="radio" name="q3" value="wrong"> 6</label>
+<label><input type="radio" name="q3" value="wrong"> 8</label>
+
+</div>
+
+
+
+<!-- ================= Q4 ================= -->
+
+<div class="section">
+
+<h2>Question 4</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int a[5]={1,3,5,7,9};
+    int i,sum=0;
+
+    for(i=0;i<5;i++){
+        if(a[i]%2)
+            sum+=a[i];
+    }
+
+    printf("%d",sum);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q4" value="correct" required> 25</label>
+<label><input type="radio" name="q4" value="wrong"> 15</label>
+<label><input type="radio" name="q4" value="wrong"> 9</label>
+<label><input type="radio" name="q4" value="wrong"> 5</label>
+
+</div>
+
+
+
+<!-- ================= Q5 ================= -->
+
+<div class="section">
+
+<h2>Question 5</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i=0;
+
+    while(i<4){
+        printf("%d",i);
+        i+=2;
+    }
+
+}
+</code></pre>
+
+<label><input type="radio" name="q5" value="wrong" required> 02</label>
+<label><input type="radio" name="q5" value="correct"> 024</label>
+<label><input type="radio" name="q5" value="wrong"> 0123</label>
+<label><input type="radio" name="q5" value="wrong"> 13</label>
+
+</div>
+
+<!-- ================= Q6 ================= -->
+
+<div class="section">
+
+<h2>Question 6</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i,j,count=0;
+
+    for(i=0;i<3;i++){
+        for(j=0;j<3;j++){
+            if(i+j>=2)
+                count++;
+        }
+    }
+
+    printf("%d",count);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q6" value="wrong" required> 3</label>
+<label><input type="radio" name="q6" value="correct"> 4</label>
+<label><input type="radio" name="q6" value="wrong"> 5</label>
+<label><input type="radio" name="q6" value="wrong"> 6</label>
+
+</div>
+
+
+
+<!-- ================= Q7 ================= -->
+
+<div class="section">
+
+<h2>Question 7</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int x=1;
+
+    for(int i=1;i<=3;i++){
+        for(int j=1;j<=2;j++){
+            x+=i+j;
+        }
+    }
+
+    printf("%d",x);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q7" value="correct" required> 16</label>
+<label><input type="radio" name="q7" value="wrong"> 15</label>
+<label><input type="radio" name="q7" value="wrong"> 13</label>
+<label><input type="radio" name="q7" value="wrong"> 18</label>
+
+</div>
+
+
+
+<!-- ================= Q8 ================= -->
+
+<div class="section">
+
+<h2>Question 8</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int f(int n){
+
+    if(n<=1) return n;
+
+    return f(n-1)+f(n-2);
+
+}
+
+int main(){
+
+    printf("%d",f(6));
+
+}
+</code></pre>
+
+<label><input type="radio" name="q8" value="correct" required> 8</label>
+<label><input type="radio" name="q8" value="wrong"> 13</label>
+<label><input type="radio" name="q8" value="wrong"> 5</label>
+<label><input type="radio" name="q8" value="wrong"> 3</label>
+
+</div>
+
+
+
+<!-- ================= Q9 ================= -->
+
+<div class="section">
+
+<h2>Question 9</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int a=2,b=3,c=4;
+
+    int x = a*b + c/a + b%c + a*b;
+
+    printf("%d",x);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q9" value="wrong" required> 12</label>
+<label><input type="radio" name="q9" value="correct"> 14</label>
+<label><input type="radio" name="q9" value="wrong"> 16</label>
+<label><input type="radio" name="q9" value="wrong"> 18</label>
+
+</div>
+
+
+
+<!-- ================= Q10 ================= -->
+
+<div class="section">
+
+<h2>Question 10</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i,j,sum=0;
+
+    for(i=1;i<=3;i++){
+        for(j=1;j<=3;j++){
+            if(i==j)
+                sum+=i;
+        }
+    }
+
+    printf("%d",sum);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q10" value="correct" required> 6</label>
+<label><input type="radio" name="q10" value="wrong"> 3</label>
+<label><input type="radio" name="q10" value="wrong"> 9</label>
+<label><input type="radio" name="q10" value="wrong"> 5</label>
+
+</div>
+
+<!-- ================= Q11 ================= -->
+
+<div class="section">
+
+<h2>Question 11</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int a[4]={2,4,6,8};
+    int i,p=1;
+
+    for(i=0;i<4;i++){
+        p*=a[i]/2;
+    }
+
+    printf("%d",p);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q11" value="wrong" required> 24</label>
+<label><input type="radio" name="q11" value="correct"> 16</label>
+<label><input type="radio" name="q11" value="wrong"> 48</label>
+<label><input type="radio" name="q11" value="wrong"> 32</label>
+
+</div>
+
+
+
+<!-- ================= Q12 ================= -->
+
+<div class="section">
+
+<h2>Question 12</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i;
+
+    for(i=0;i<5;i++){
+
+        if(i==3)
+            break;
+
+    }
+
+    printf("%d",i);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q12" value="correct" required> 3</label>
+<label><input type="radio" name="q12" value="wrong"> 4</label>
+<label><input type="radio" name="q12" value="wrong"> 5</label>
+<label><input type="radio" name="q12" value="wrong"> 2</label>
+
+</div>
+
+
+
+<!-- ================= Q13 ================= -->
+
+<div class="section">
+
+<h2>Question 13</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i;
+
+    for(i=0;i<4;i++){
+
+        if(i==2)
+            continue;
+
+        printf("%d",i);
+
+    }
+
+}
+</code></pre>
+
+<label><input type="radio" name="q13" value="correct" required> 013</label>
+<label><input type="radio" name="q13" value="wrong"> 0123</label>
+<label><input type="radio" name="q13" value="wrong"> 023</label>
+<label><input type="radio" name="q13" value="wrong"> 123</label>
+
+</div>
+
+
+
+<!-- ================= Q14 ================= -->
+
+<div class="section">
+
+<h2>Question 14</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i,j;
+
+    for(i=1;i<=3;i++){
+        for(j=1;j<=i;j++){
+            printf("%d",j);
+        }
+    }
+
+}
+</code></pre>
+
+<label><input type="radio" name="q14" value="correct" required> 112123</label>
+<label><input type="radio" name="q14" value="wrong"> 123123</label>
+<label><input type="radio" name="q14" value="wrong"> 111222333</label>
+<label><input type="radio" name="q14" value="wrong"> 123</label>
+
+</div>
+
+
+
+<!-- ================= Q15 ================= -->
+
+<div class="section">
+
+<h2>Question 15</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int x=1;
+
+    for(int i=1;i<=3;i++){
+
+        x = x*i + 1;
+
+    }
+
+    printf("%d",x);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q15" value="correct" required> 10</label>
+<label><input type="radio" name="q15" value="wrong"> 9</label>
+<label><input type="radio" name="q15" value="wrong"> 7</label>
+<label><input type="radio" name="q15" value="wrong"> 13</label>
+
+</div>
+
+<!-- ================= Q16 ================= -->
+
+<div class="section">
+
+<h2>Question 16</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int f(int n){
+
+    if(n==1) return 1;
+
+    return n*f(n-1);
+
+}
+
+int main(){
+
+    printf("%d",f(4));
+
+}
+</code></pre>
+
+<label><input type="radio" name="q16" value="wrong" required> 12</label>
+<label><input type="radio" name="q16" value="correct"> 24</label>
+<label><input type="radio" name="q16" value="wrong"> 16</label>
+<label><input type="radio" name="q16" value="wrong"> 20</label>
+
+</div>
+
+
+
+<!-- ================= Q17 ================= -->
+
+<div class="section">
+
+<h2>Question 17</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i,j,sum=0;
+
+    for(i=1;i<=4;i++){
+        for(j=1;j<=i;j++){
+            sum++;
+        }
+    }
+
+    printf("%d",sum);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q17" value="wrong" required> 8</label>
+<label><input type="radio" name="q17" value="correct"> 10</label>
+<label><input type="radio" name="q17" value="wrong"> 12</label>
+<label><input type="radio" name="q17" value="wrong"> 14</label>
+
+</div>
+
+
+
+<!-- ================= Q18 ================= -->
+
+<div class="section">
+
+<h2>Question 18</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i=0;
+
+    while(i<5){
+
+        i++;
+
+        if(i%2==0)
+            continue;
+
+        printf("%d",i);
+
+    }
+
+}
+</code></pre>
+
+<label><input type="radio" name="q18" value="wrong" required> 12345</label>
+<label><input type="radio" name="q18" value="correct"> 135</label>
+<label><input type="radio" name="q18" value="wrong"> 24</label>
+<label><input type="radio" name="q18" value="wrong"> 15</label>
+
+</div>
+
+
+
+<!-- ================= Q19 ================= -->
+
+<div class="section">
+
+<h2>Question 19</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int a=1,b=1,c;
+
+    for(int i=0;i<3;i++){
+
+        c=a+b;
+        a=b;
+        b=c;
+
+    }
+
+    printf("%d",c);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q19" value="wrong" required> 3</label>
+<label><input type="radio" name="q19" value="correct"> 5</label>
+<label><input type="radio" name="q19" value="wrong"> 8</label>
+<label><input type="radio" name="q19" value="wrong"> 13</label>
+
+</div>
+
+
+
+<!-- ================= Q20 ================= -->
+
+<div class="section">
+
+<h2>Question 20</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i,j;
+
+    for(i=1;i<=3;i++){
+        for(j=1;j<=3;j++){
+            printf("%d",i+j);
+        }
+    }
+
+}
+</code></pre>
+
+<label><input type="radio" name="q20" value="correct" required> 234345456</label>
+<label><input type="radio" name="q20" value="wrong"> 123234345</label>
+<label><input type="radio" name="q20" value="wrong"> 345456567</label>
+<label><input type="radio" name="q20" value="wrong"> 222333444</label>
+
+</div>
+
+<!-- ================= Q21 ================= -->
+
+<div class="section">
+
+<h2>Question 21</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i=1,sum=0;
+
+    while(i<=5){
+
+        sum+=i*i;
+        i++;
+
+    }
+
+    printf("%d",sum);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q21" value="wrong" required> 30</label>
+<label><input type="radio" name="q21" value="correct"> 55</label>
+<label><input type="radio" name="q21" value="wrong"> 25</label>
+<label><input type="radio" name="q21" value="wrong"> 35</label>
+
+</div>
+
+
+
+<!-- ================= Q22 ================= -->
+
+<div class="section">
+
+<h2>Question 22</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i,j;
+
+    for(i=1;i<=3;i++){
+        for(j=1;j<=3;j++){
+
+            if(i*j%2==0)
+                printf("1");
+            else
+                printf("0");
+
+        }
+    }
+
+}
+</code></pre>
+
+<label><input type="radio" name="q22" value="correct" required> 010101010</label>
+<label><input type="radio" name="q22" value="wrong"> 011011011</label>
+<label><input type="radio" name="q22" value="wrong"> 101101101</label>
+<label><input type="radio" name="q22" value="wrong"> 001001001</label>
+
+</div>
+
+
+
+<!-- ================= Q23 ================= -->
+
+<div class="section">
+
+<h2>Question 23</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int f(int n){
+
+    if(n<=0) return 0;
+
+    return n + f(n-3);
+
+}
+
+int main(){
+
+    printf("%d",f(7));
+
+}
+</code></pre>
+
+<label><input type="radio" name="q23" value="wrong" required> 7</label>
+<label><input type="radio" name="q23" value="wrong"> 10</label>
+<label><input type="radio" name="q23" value="correct"> 12</label>
+<label><input type="radio" name="q23" value="wrong"> 14</label>
+
+</div>
+
+
+
+<!-- ================= Q24 ================= -->
+
+<div class="section">
+
+<h2>Question 24</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i,j,count=0;
+
+    for(i=0;i<4;i++)
+        for(j=0;j<4;j++)
+            if(i<j)
+                count++;
+
+    printf("%d",count);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q24" value="wrong" required> 4</label>
+<label><input type="radio" name="q24" value="wrong"> 5</label>
+<label><input type="radio" name="q24" value="correct"> 6</label>
+<label><input type="radio" name="q24" value="wrong"> 8</label>
+
+</div>
+
+
+
+<!-- ================= Q25 ================= -->
+
+<div class="section">
+
+<h2>Question 25</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int x=1;
+
+    for(int i=1;i<=4;i++)
+        x = x + i*i;
+
+    printf("%d",x);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q25" value="wrong" required> 25</label>
+<label><input type="radio" name="q25" value="wrong"> 30</label>
+<label><input type="radio" name="q25" value="correct"> 31</label>
+<label><input type="radio" name="q25" value="wrong"> 35</label>
+
+</div>
+
+<!-- ================= Q26 ================= -->
+
+<div class="section">
+
+<h2>Question 26</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int a=5;
+
+    printf("%d",a<<2);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q26" value="wrong" required> 10</label>
+<label><input type="radio" name="q26" value="correct"> 20</label>
+<label><input type="radio" name="q26" value="wrong"> 40</label>
+<label><input type="radio" name="q26" value="wrong"> 8</label>
+
+</div>
+
+
+
+<!-- ================= Q27 ================= -->
+
+<div class="section">
+
+<h2>Question 27</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int a=16;
+
+    printf("%d",a>>2);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q27" value="wrong" required> 2</label>
+<label><input type="radio" name="q27" value="correct"> 4</label>
+<label><input type="radio" name="q27" value="wrong"> 8</label>
+<label><input type="radio" name="q27" value="wrong"> 16</label>
+
+</div>
+
+
+
+<!-- ================= Q28 ================= -->
+
+<div class="section">
+
+<h2>Question 28</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i,j;
+
+    for(i=1;i<=3;i++){
+        for(j=1;j<=i;j++){
+            printf("%d",i*j);
+        }
+    }
+
+}
+</code></pre>
+
+<label><input type="radio" name="q28" value="correct" required> 126369</label>
+<label><input type="radio" name="q28" value="wrong"> 123456</label>
+<label><input type="radio" name="q28" value="wrong"> 112233</label>
+<label><input type="radio" name="q28" value="wrong"> 369126</label>
+
+</div>
+
+
+
+<!-- ================= Q29 ================= -->
+
+<div class="section">
+
+<h2>Question 29</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i=1,x=1;
+
+    while(i<=4){
+        x*=i;
+        i++;
+    }
+
+    printf("%d",x);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q29" value="wrong" required> 12</label>
+<label><input type="radio" name="q29" value="correct"> 24</label>
+<label><input type="radio" name="q29" value="wrong"> 16</label>
+<label><input type="radio" name="q29" value="wrong"> 32</label>
+
+</div>
+
+
+
+<!-- ================= Q30 ================= -->
+
+<div class="section">
+
+<h2>Question 30</h2>
+
+<p>What will be the output?</p>
+
+<pre><code>
+#include&lt;stdio.h&gt;
+
+int main(){
+
+    int i,j,sum=0;
+
+    for(i=1;i<=3;i++)
+        for(j=1;j<=3;j++)
+            sum+=i+j;
+
+    printf("%d",sum);
+
+}
+</code></pre>
+
+<label><input type="radio" name="q30" value="wrong" required> 27</label>
+<label><input type="radio" name="q30" value="wrong"> 30</label>
+<label><input type="radio" name="q30" value="correct"> 36</label>
+<label><input type="radio" name="q30" value="wrong"> 18</label>
+
+</div>
+
+
+<button type="button" onclick="confirmSubmit()">
+Submit Test
+</button>
+
+</div>
+
+</form>
+
+
+
+<footer class="footer">
+<h2>Developed by</h2>
+<h3>Team: Gravity Coders ©</h3>
+
+<p>
+Vansh Agarwal | Yash Rastogi | Aman Pratap Singh
+</p>
+
+<p>
+Online Testing Platform using HTML, CSS, JS, PHP & MySQL
+</p>
+
+</footer>
+
+
+
+
+<script>
+
+/* ================= TIMER ================= */
+
+let totalTime = 3600;   // 1 hour
+let time = totalTime;
+
+let timer = document.getElementById("timer");
+let form = document.getElementById("testForm");
+
+let countdown = setInterval(function(){
+
+let minutes = Math.floor(time / 60);
+let seconds = time % 60;
+
+if(seconds < 10) seconds = "0" + seconds;
+
+timer.innerHTML =
+"Time Left: " + minutes + ":" + seconds;
+
+time--;
+
+if(time < 0){
+
+clearInterval(countdown);
+
+submitTest();
+
+}
+
+},1000);
+
+
+
+/* ================= FULLSCREEN ================= */
+
+function startExam(){
+
+let el = document.documentElement;
+
+if(el.requestFullscreen){
+el.requestFullscreen();
+}
+
+}
+
+window.onload = startExam;
+
+
+
+/* exit fullscreen -> submit */
+
+document.addEventListener("fullscreenchange", function(){
+
+if(!document.fullscreenElement){
+
+alert("Fullscreen exited. Test submitted.");
+
+form.submit();
+
+}
+
+});
+
+
+
+/* ================= TAB CHANGE ================= */
+
+document.addEventListener("visibilitychange", function(){
+
+if(document.hidden){
+
+alert("Tab change detected. Test submitted.");
+
+form.submit();
+
+}
+
+});
+
+
+
+/* ================= DISABLE RIGHT CLICK ================= */
+
+document.addEventListener("contextmenu", function(e){
+e.preventDefault();
+});
+
+
+
+/* ================= DISABLE KEYS ================= */
+
+document.addEventListener("keydown", function(e){
+
+if(e.key === "F12") e.preventDefault();
+
+if(e.ctrlKey && e.key === "c") e.preventDefault();
+if(e.ctrlKey && e.key === "u") e.preventDefault();
+if(e.ctrlKey && e.key === "s") e.preventDefault();
+if(e.ctrlKey && e.key === "p") e.preventDefault();
+
+if(e.ctrlKey && e.shiftKey && e.key === "I") e.preventDefault();
+if(e.ctrlKey && e.shiftKey && e.key === "J") e.preventDefault();
+if(e.ctrlKey && e.shiftKey && e.key === "C") e.preventDefault();
+
+});
+
+
+
+/* ================= DISABLE BACK ================= */
+
+history.pushState(null,null,location.href);
+
+window.onpopstate = function(){
+history.go(1);
+};
+
+
+
+/* ================= DISABLE DRAG ================= */
+
+document.addEventListener("dragstart", function(e){
+e.preventDefault();
+});
+
+
+
+/* ================= POPUP SUBMIT ================= */
+
+function confirmSubmit(){
+
+if(!form.checkValidity()){
+
+form.reportValidity();
+return;
+
+}
+
+showPopup();
+
+}
+
+
+
+function showPopup(){
+
+let used = totalTime - time;
+
+let m = Math.floor(used/60);
+let s = used%60;
+
+if(s<10) s="0"+s;
+
+document.getElementById("timeTaken").innerHTML =
+m + ":" + s;
+
+document.getElementById("popup").style.display = "flex";
+
+}
+
+
+
+function submitTest(){
+
+document.getElementById("popup").style.display="none";
+
+form.submit();
+
+}
+
+
+
+function closePopup(){
+
+document.getElementById("popup").style.display="none";
+
+}
+
+
+
+alert(
+"Exam Mode Enabled\n\nDo not exit fullscreen\nDo not change tab\nTest will auto submit"
+);
+
+</script>
+
+
+<div id="popup" class="popup">
+
+<div class="popup-box">
+
+<h2>Submit Test?</h2>
+
+<p>Time Taken: <span id="timeTaken"></span></p>
+
+<button onclick="submitTest()">Submit</button>
+
+<button onclick="closePopup()">Cancel</button>
+
+</div>
+
+</div>
+</body>
+</html>
